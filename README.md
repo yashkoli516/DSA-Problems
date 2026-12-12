@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashkoli516/DSA-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -22,4 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
