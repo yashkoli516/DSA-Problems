@@ -1,18 +1,18 @@
 class Solution {
     public int mySqrt(int x) {
-        long ans = 0;
-        long low = 0;
-        long high = x;
-        long mid = (low+high)/2;
+        int ans = 0;
+        int low = 0;
+        int high = x;
+        int mid = (low+high)/2;
         while(low<=high)
         {
-            if(mid*mid==x)
+            if((long)mid*mid==x)
             {
-                return (int) mid;
+                return mid;
             }
-            else if(mid * mid <x)
+            else if((long)mid * mid <x)
             {
-                ans =(long) mid;
+                ans = mid;
                 low = mid + 1;
             }
             else
@@ -21,7 +21,7 @@ class Solution {
             }
             mid = (low+high)/2;
         }
-        return (int)ans;
+        return ans;
         /*while((long)(ans+1)*(ans+1)<=x)
         {
             ans=ans+1;
