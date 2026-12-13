@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/yashkoli516/DSA-Problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/yashkoli516/DSA-Problems/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
 ## Binary Search
 |  |
