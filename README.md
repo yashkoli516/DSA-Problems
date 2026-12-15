@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/yashkoli516/DSA-Problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/yashkoli516/DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashkoli516/DSA-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/yashkoli516/DSA-Problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -33,4 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yashkoli516/DSA-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
