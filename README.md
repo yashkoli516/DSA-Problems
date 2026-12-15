@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/yashkoli516/DSA-Problems/tree/master/0137-single-number-ii) |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashkoli516/DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Bit Manipulation
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/yashkoli516/DSA-Problems/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/yashkoli516/DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
@@ -38,4 +40,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/yashkoli516/DSA-Problems/tree/master/0319-bulb-switcher) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
