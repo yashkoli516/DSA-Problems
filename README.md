@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/yashkoli516/DSA-Problems/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/yashkoli516/DSA-Problems/tree/master/0326-power-of-three) |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yashkoli516/DSA-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/yashkoli516/DSA-Problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashkoli516/DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -60,4 +61,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+## Depth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
