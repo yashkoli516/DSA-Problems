@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/yashkoli516/DSA-Problems/tree/master/0137-single-number-ii) |
 | [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/yashkoli516/DSA-Problems/tree/master/0283-move-zeroes) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashkoli516/DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Bit Manipulation
 |  |
@@ -85,4 +86,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/yashkoli516/DSA-Problems/tree/master/0365-water-and-jug-problem) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/yashkoli516/DSA-Problems/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
