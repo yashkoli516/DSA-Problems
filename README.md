@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/yashkoli516/DSA-Problems/tree/master/0283-move-zeroes) |
 | [1920-build-array-from-permutation](https://github.com/yashkoli516/DSA-Problems/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/yashkoli516/DSA-Problems/tree/master/1929-concatenation-of-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/yashkoli516/DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Bit Manipulation
 |  |
@@ -112,5 +113,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/yashkoli516/DSA-Problems/tree/master/1920-build-array-from-permutation) |
+| [1929-concatenation-of-array](https://github.com/yashkoli516/DSA-Problems/tree/master/1929-concatenation-of-array) |
 | [3894-traffic-signal-color](https://github.com/yashkoli516/DSA-Problems/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
