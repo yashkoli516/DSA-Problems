@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashkoli516/DSA-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yashkoli516/DSA-Problems/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/yashkoli516/DSA-Problems/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/yashkoli516/DSA-Problems/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/yashkoli516/DSA-Problems/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/yashkoli516/DSA-Problems/tree/master/0125-valid-palindrome) |
 | [3894-traffic-signal-color](https://github.com/yashkoli516/DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
