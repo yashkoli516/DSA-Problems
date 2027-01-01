@@ -18,11 +18,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/yashkoli516/DSA-Problems/tree/master/0067-add-binary) |
 | [0137-single-number-ii](https://github.com/yashkoli516/DSA-Problems/tree/master/0137-single-number-ii) |
 ## Math
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/yashkoli516/DSA-Problems/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/yashkoli516/DSA-Problems/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/yashkoli516/DSA-Problems/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/yashkoli516/DSA-Problems/tree/master/0263-ugly-number) |
@@ -111,12 +113,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/yashkoli516/DSA-Problems/tree/master/0014-longest-common-prefix) |
+| [0067-add-binary](https://github.com/yashkoli516/DSA-Problems/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/yashkoli516/DSA-Problems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/yashkoli516/DSA-Problems/tree/master/0344-reverse-string) |
 | [3894-traffic-signal-color](https://github.com/yashkoli516/DSA-Problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/yashkoli516/DSA-Problems/tree/master/0067-add-binary) |
 | [1920-build-array-from-permutation](https://github.com/yashkoli516/DSA-Problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/yashkoli516/DSA-Problems/tree/master/1929-concatenation-of-array) |
 | [3894-traffic-signal-color](https://github.com/yashkoli516/DSA-Problems/tree/master/3894-traffic-signal-color) |
