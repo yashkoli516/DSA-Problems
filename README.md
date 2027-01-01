@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/yashkoli516/DSA-Problems/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/yashkoli516/DSA-Problems/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
@@ -132,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/yashkoli516/DSA-Problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/yashkoli516/DSA-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
